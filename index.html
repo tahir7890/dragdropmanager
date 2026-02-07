@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Organizer - Drag & Drop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-tasks"></i> Task Organizer</h1>
+            <button id="addListBtn" class="btn btn-primary">
+                <i class="fas fa-plus"></i> Add List
+            </button>
+        </header>
+
+        <main class="main-content">
+            <div id="listsContainer" class="lists-container">
+                <!-- Lists will be dynamically added here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Add List Modal -->
+    <div id="addListModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Create New List</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="listTitleInput" placeholder="Enter list title..." maxlength="50">
+                <div class="modal-actions">
+                    <button id="createListBtn" class="btn btn-primary">Create List</button>
+                    <button id="cancelListBtn" class="btn btn-secondary">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Card Modal -->
+    <div id="addCardModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Card</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="cardTitleInput" placeholder="Enter card title..." maxlength="100">
+                <textarea id="cardDescriptionInput" placeholder="Enter card description (optional)" maxlength="500"></textarea>
+                <div class="modal-actions">
+                    <button id="createCardBtn" class="btn btn-primary">Add Card</button>
+                    <button id="cancelCardBtn" class="btn btn-secondary">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
